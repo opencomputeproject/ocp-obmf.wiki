@@ -35,7 +35,6 @@ Firmware implementation, creation of any new security protocols/methodologies, e
 
 # Workstream Leadership
 [Kasper Wszolek (Intel)](mailto:kasper.wszolek@intel.com)
-
 [Bharat Pillilli (Microsoft)](mailto:bharat.pillilli@microsoft.com)
 
 # Mailing List
