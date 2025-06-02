@@ -1,0 +1,54 @@
+# Disclaimer
+
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+
+# Welcome
+
+Welcome to the OCP Open Boot and Management Framework (OBMF) Workstream. 
+
+This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
+
+This workstream is a closed CLA Workstream. 
+
+
+# Charter
+**Requirements and objectives for the Specification:**
+A specification to prescribe the DC-SCM interface (or a list of recommended physical interfaces) and standardized protocol for use in boot, configuration and runtime communication between Host Processor or other devices on the Host Processor Module (HPM) and Baseboard Management Controller (BMC) on the DC-SCM Module. The new protocol and interface shall meet the following requirements:
+* Host Processor (CPU) vendor agnostic
+* Applicable to non-DC-SCM use cases
+* Reusable for other devices e.g. PCIe Cards, CXL Cards, etc.
+* Should be physical interface agnostic protocol (e.g., MCTP/PLDM) 
+* Recommended physical interface choices for DC-SCM use cases
+* Supporting adoption model for vendor specific features (vendor extensions)
+* Leveraging OCP standards & DMTF standards
+* Align to existing security standards and requirements (e.g., SPDM)
+
+**Scope:**
+Definition of protocol details including but not limited to use cases and applicability, definition of initiator and target, protocol states definitions and state transition flows, API definition, message formats and encoding, security requirements, alignment and reuse of existing communication standards defined by DMTF.
+Definition of firmware requirements and operation for purposes of protocol initialization and usage.
+Additional details and design documents to improve interoperability between vendors.
+Requirements pertaining to the use of other devices and specifications including but not limited to MHS, DC-SCM, Streaming Boot, DMTF MCTP, DMTF PLDM.
+
+**Out of scope:**
+Firmware implementation, creation of any new security protocols/methodologies, electrical compliance requirements.
+
+
+# Workstream Leadership
+[Kasper Wszolek (Intel)](mailto:kasper.wszolek@intel.com)
+[Bharat Pillilli (Microsoft)](mailto:bharat.pillilli@microsoft.com)
+
+# Mailing List
+Subscribe to get updates from OBMF WS and provide your feedback via public mailing list [OCP OBMF at Groups.io](https://ocp-all.groups.io/g/ocp-obmf)
+
+# Published Documents
+**OBMF Requirements **
+| Type | Title | Revision | Date |
+|:-------:|:-------:|:-------:|:-------:|
+|Requirements|[OBMF Requirements]()|1.0|June 2, 2025|
+
+
+# Presentations 
+**OCP EMEA Summit 2025**
+| Presenters | Title | Recording | Slides |
+|:-------:|:-------:|:-------:|:-------:|
+|Kasper Wszolek (Intel)<br>Bharat Pillili (Microsoft)<br>Janusz Jurski (Intel)| Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM | [Video](https://www.youtube.com/watch?v=-kglIeDtKz0) | [Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link) |
