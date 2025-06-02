@@ -34,8 +34,8 @@ Firmware implementation, creation of any new security protocols/methodologies, e
 
 
 # Workstream Leadership
-[Kasper Wszolek (Intel)](mailto:kasper.wszolek@intel.com)
-[Bharat Pillilli (Microsoft)](mailto:bharat.pillilli@microsoft.com)
++ [Kasper Wszolek (Intel)](mailto:kasper.wszolek@intel.com)
++ [Bharat Pillilli (Microsoft)](mailto:bharat.pillilli@microsoft.com)
 
 # Mailing List
 Subscribe to get updates from OBMF WS and provide your feedback via public mailing list [OCP OBMF at Groups.io](https://ocp-all.groups.io/g/ocp-obmf)
