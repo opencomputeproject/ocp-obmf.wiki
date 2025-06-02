@@ -6,10 +6,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 Welcome to the OCP Open Boot and Management Framework (OBMF) Workstream. 
 
-This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
-
-This workstream is a closed CLA Workstream. 
-
+This workstream is a closed CLA Workstream under [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
 
 # Charter
 **Requirements and objectives for the Specification:**
