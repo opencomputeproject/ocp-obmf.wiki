@@ -41,7 +41,7 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 **OBMF Requirements**
 | Type | Title | Revision | Date |
 |:-------:|:-------:|:-------:|:-------:|
-|Requirements|[OBMF Requirements]()|1.0|June 2, 2025|
+|Requirements|[OBMF Requirements](https://docs.google.com/spreadsheets/d/1GCZxRVyMVSAH4PhWPj1_HNDjSJf8fc3pjWWKpv7WYAU/edit?usp=sharing)|1.0|June 2, 2025|
 
 
 # Presentations 
