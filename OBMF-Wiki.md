@@ -46,6 +46,6 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 
 # Presentations 
 **OCP EMEA Summit 2025**
-| Presenters | Title | Recording | Slides |
-|:-------:|:-------:|:-------:|:-------:|
-|Kasper Wszolek (Intel)<br>Bharat Pillili (Microsoft)<br>Janusz Jurski (Intel)| Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM | [Video](https://www.youtube.com/watch?v=-kglIeDtKz0) | [Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link) |
+| Title | Recording | Slides |
+|:-------:|:-------:|:-------:|
+|Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM|[Video](https://www.youtube.com/watch?v=-kglIeDtKz0)|[Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link)|
