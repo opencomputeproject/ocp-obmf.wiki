@@ -9,7 +9,7 @@ Welcome to the OCP Open Boot and Management Framework (OBMF) Workstream.
 This workstream is a closed CLA Workstream under [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
 
 # Charter
-**Requirements and objectives for the Specification:**
+## **Requirements and objectives for the Specification:**
 A specification to prescribe the DC-SCM interface (or a list of recommended physical interfaces) and standardized protocol for use in boot, configuration and runtime communication between Host Processor or other devices on the Host Processor Module (HPM) and Baseboard Management Controller (BMC) on the DC-SCM Module. The new protocol and interface shall meet the following requirements:
 * Host Processor (CPU) vendor agnostic
 * Applicable to non-DC-SCM use cases
