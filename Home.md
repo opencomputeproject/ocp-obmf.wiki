@@ -20,7 +20,7 @@ A specification to prescribe the DC-SCM interface (or a list of recommended phys
 * Leveraging OCP standards & DMTF standards
 * Align to existing security standards and requirements (e.g., SPDM)
 
-**Scope:**
+## **Scope:**
 Definition of protocol details including but not limited to use cases and applicability, definition of initiator and target, protocol states definitions and state transition flows, API definition, message formats and encoding, security requirements, alignment and reuse of existing communication standards defined by DMTF.
 Definition of firmware requirements and operation for purposes of protocol initialization and usage.
 Additional details and design documents to improve interoperability between vendors.
