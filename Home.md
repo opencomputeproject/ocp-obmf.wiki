@@ -45,7 +45,7 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 
 
 # Presentations 
-**OCP EMEA Summit 2025**
-| Title | Recording | Slides |
-|:-------:|:-------:|:-------:|
-|Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM|[Video](https://www.youtube.com/watch?v=-kglIeDtKz0)|[Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link)|
+|Event| Title | Recording | Slides |
+|:---:|:-------:|:-------:|:-------:|
+|OCP EMEA Summit 2025|Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM|[Video](https://www.youtube.com/watch?v=-kglIeDtKz0)|[Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link)|
+|[OCP Global Summit 2025](https://2025ocpglobal.fnvirtual.app/a/schedule/#;)|Inside the OBMF Workstream: Latest Spec Developments and Roadmap| | |
