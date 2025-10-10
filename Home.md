@@ -44,7 +44,7 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 |Requirements|[OBMF Requirements](https://docs.google.com/spreadsheets/d/1GCZxRVyMVSAH4PhWPj1_HNDjSJf8fc3pjWWKpv7WYAU/edit?usp=sharing)|0.8|June 2, 2025|
 |Specification|OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification|0.7|TBD|
 |Supplemental|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification Supplement - RDL Files](https://github.com/opencomputeproject/ocp-obmf/tree/main/RDL_Files)|0.7|October 10, 2025|
-|Specification|Universal Serial Bus Device Class Specification for OCP Open Boot and Management Framework - Interface Consolidation Protocol|0.7|TBD|
+|Specification|[Universal Serial Bus Device Class Specification for OCP Open Boot and Management Framework - Interface Consolidation Protocol](https://github.com/opencomputeproject/ocp-obmf/blob/main/OBMF-ICP%20over%20USB/OBMF-ICP%20over%20USB%20revision%200.7.pdf)|0.7|October 10, 2025|
 
 
 
