@@ -45,7 +45,7 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 |:-------:|:-------:|:-------:|:-------:|
 |Specification|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification](https://github.com/opencomputeproject/ocp-obmf/blob/main/OBMF-ICP%20Specification/OBMF-ICP%20Specification%20revision%200.7.1.pdf)|0.7.1|October 30, 2025|
 |Supplemental|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification Supplement - RDL Files](https://github.com/opencomputeproject/ocp-obmf/tree/main/RDL_Files)|0.7|October 10, 2025|
-|Specification|[Universal Serial Bus Device Class Specification for OCP Open Boot and Management Framework - Interface Consolidation Protocol](https://github.com/opencomputeproject/ocp-obmf/blob/main/OBMF-ICP%20over%20USB/OBMF-ICP%20over%20USB%20revision%201.0rc.pdf)|1.0 Release Candidate|March 5, 2026|
+|Specification|[Universal Serial Bus Device Class Specification for OCP Open Boot and Management Framework - Interface Consolidation Protocol](https://github.com/opencomputeproject/ocp-obmf/blob/main/OBMF-ICP%20over%20USB/OBMF-ICP%20over%20USB%20revision%201.0rc.pdf)|1.0 Release Candidate (Work-in-progress)|March 5, 2026|
 |Specification|DMTF Standard. DSP0295, OBMF-ICP over Management Component Transport Protocol (MCTP) Binding Specification|TBD|TBD|
 
 ## Historical
