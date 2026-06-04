@@ -63,4 +63,4 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 |:---:|:-------:|:-------:|:-------:|
 |OCP EMEA Summit 2025|Open Boot and Management Framework - on the mission for Universal- Vendor Agnostic DC-SCM|[Video](https://www.youtube.com/watch?v=-kglIeDtKz0)|[Slides](https://drive.google.com/file/d/1yR9PDAPCEbtwb-RtRBMnCDOY7AoKzDAn/view?usp=drive_link)|
 |[OCP Global Summit 2025](https://2025ocpglobal.fnvirtual.app/a/schedule/#;)|Inside the OBMF Workstream: Latest Spec Developments and Roadmap|[Video](https://www.youtube.com/watch?v=Z-cgfYSKJqY) | [Slides](https://drive.google.com/file/d/17qU_Cn0YCdn-2u5ThOqHD_t5-00k7UNJ/view?usp=drivesdk) |
-|[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|OBMF for Efficient Management of AI Platforms|Video coming soon|Slides coming soon|
+|[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|OBMF for Efficient Management of AI Platforms|[Video](https://www.youtube.com/watch?v=KCY-d4Irxrs)|[Slides](https://drive.google.com/file/d/18x57cqvXWFEJAKuVJaa0ClAzHxiK-tN5/view?usp=drivesdk)|
