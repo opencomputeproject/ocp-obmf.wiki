@@ -6,7 +6,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 Welcome to the OCP Open Boot and Management Framework (OBMF) Workstream. 
 
-This workstream is a closed CLA Workstream under [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
+This workstream is an "open CLA" Workstream under [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management). The group welcomes new members and all join requests will be accepted after signing the standard OCP CLA by the joining company. If you want to join, please contact the chairs at the emails provided below.
 
 # Charter
 ## **Requirements and objectives for the Specification**
@@ -29,13 +29,12 @@ Requirements pertaining to the use of other devices and specifications including
 ## **Out of scope**
 Firmware implementation, creation of any new security protocols/methodologies, electrical compliance requirements.
 
-
 # Workstream Leadership
-* [Janusz Jurski (Intel)](mailto:janusz.jurski@intel.com)
+* [Janusz Jurski (Intel)](mailto:janusz.jurski@ocproject.net)
 * [Bharat Pillilli (Microsoft)](mailto:bharat.pillilli@microsoft.com)
 
 # Mailing List
-Subscribe to get updates from OBMF WS and provide your feedback via public mailing list [OCP OBMF at Groups.io](https://ocp-all.groups.io/g/ocp-obmf)
+Subscribe to get updates from OBMF WS and provide your feedback via public mailing list [OCP OBMF at Groups.io](https://ocp-all.groups.io/g/ocp-obmf).
 
 # Published Documents
 
@@ -67,3 +66,9 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 |[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|OBMF for Efficient Management of AI Platforms|[Video](https://www.youtube.com/watch?v=KCY-d4Irxrs)|[Slides](https://drive.google.com/file/d/18x57cqvXWFEJAKuVJaa0ClAzHxiK-tN5/view?usp=drivesdk)|
 |[OCP Global Summit 2026](https://www.opencompute.org/events/ocp-summit/2026-ocp-global-summit/recorded-content/)|OBMF Specifications and Workstream Status Update|[Video](https://www.youtube.com/watch?v=HW5A2tnIuSM)|[Slides](https://drive.google.com/file/d/1Qhd3gTs0YK-BRT-8mlaC21fbqChoBJ-L/view?usp=drivesdk)|
 
+# Demos
+OBMF Workstream member companies presented a number of demos / prototypes as listed below:
+| Company | Demo Information | Presentation Date |
+|:---:|:---:|:---:|
+| Advanced Micro Devices | [OCP Global Summit 2026 Demo](https://www.youtube.com/watch?v=KynNHATNLhE) | Oct 12-15, 2026|
+| Arm Limited | [OCP Global Summit 2026 Demo](https://git.gitlab.arm.com/server_management/PoCs/fvp-poc/-/blob/main/docs/obmf/README.md) | Oct 12-15, 2026|
