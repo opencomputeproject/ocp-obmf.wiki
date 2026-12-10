@@ -42,6 +42,7 @@ Subscribe to get updates from OBMF WS and provide your feedback via public maili
 
 | Type | Title | Revision | Date |
 |:-------:|:-------:|:-------:|:-------:|
+|Specification Errata|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification Version 1.0.0 Errata](https://github.com/opencomputeproject/ocp-obmf/blob/main/OBMF-ICP%20Specification/obmf-icp-1-0-0_Errata1_RC1.pdf)|Errata Revision 1.0.0|December 9, 2026|
 |Specification|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification](https://www.opencompute.org/wp-content/uploads/2026/10/obmf-icp-1-0-0.pdf)|1.0.0|October 7, 2026|
 |Supplemental|[OCP Open Boot and Management Framework - Interface Consolidation Protocol (OBMF-ICP) Specification Supplement - RDL Files](https://github.com/opencomputeproject/ocp-obmf/tree/main/RDL_Files)|0.7|October 10, 2025|
 |Specification|[Universal Serial Bus Device Class Specification for OCP Open Boot and Management Framework - Interface Consolidation Protocol](https://www.opencompute.org/documents/obmf-icp-over-usb-1-0-pdf)|1.0|April 10, 2026|
